@@ -1,0 +1,53 @@
+{
+  "name": "Process",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "ID do projeto associado"
+    },
+    "name": {
+      "type": "string",
+      "description": "Nome do processo"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o do processo"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "renewable",
+        "non_renewable",
+        "purchased",
+        "labor_services",
+        "transformation",
+        "output"
+      ],
+      "description": "Categoria do processo"
+    },
+    "output_amount": {
+      "type": "number",
+      "description": "Quantidade de output principal (unidade funcional)"
+    },
+    "output_unit": {
+      "type": "string",
+      "description": "Unidade do output (ex: kg, J, m\u00b3)"
+    },
+    "position_x": {
+      "type": "number",
+      "default": 0,
+      "description": "Posi\u00e7\u00e3o X no diagrama"
+    },
+    "position_y": {
+      "type": "number",
+      "default": 0,
+      "description": "Posi\u00e7\u00e3o Y no diagrama"
+    }
+  },
+  "required": [
+    "project_id",
+    "name",
+    "category"
+  ]
+}

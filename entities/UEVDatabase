@@ -1,0 +1,47 @@
+{
+  "name": "UEVDatabase",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do recurso/material"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "renewable_resource",
+        "non_renewable_resource",
+        "material",
+        "energy",
+        "service",
+        "product"
+      ],
+      "description": "Categoria do recurso"
+    },
+    "uev_value": {
+      "type": "number",
+      "description": "Valor do UEV (sej/unidade)"
+    },
+    "unit": {
+      "type": "string",
+      "description": "Unidade de refer\u00eancia"
+    },
+    "baseline": {
+      "type": "string",
+      "description": "Baseline de refer\u00eancia (ex: 15.83E+24 sej/yr)"
+    },
+    "reference": {
+      "type": "string",
+      "description": "Refer\u00eancia bibliogr\u00e1fica"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Observa\u00e7\u00f5es"
+    }
+  },
+  "required": [
+    "name",
+    "uev_value",
+    "unit"
+  ]
+}

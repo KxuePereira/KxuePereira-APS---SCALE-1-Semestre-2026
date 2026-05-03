@@ -1,0 +1,40 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do projeto"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o do projeto"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "completed",
+        "archived"
+      ],
+      "default": "draft",
+      "description": "Status do projeto"
+    },
+    "functional_unit": {
+      "type": "string",
+      "description": "Unidade funcional do sistema (ex: 1 kWh, 1 kg)"
+    },
+    "system_boundary": {
+      "type": "string",
+      "description": "Fronteira do sistema analisado"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notas adicionais"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

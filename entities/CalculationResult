@@ -1,0 +1,97 @@
+{
+  "name": "CalculationResult",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "ID do projeto"
+    },
+    "calculation_name": {
+      "type": "string",
+      "description": "Nome/identificador do c\u00e1lculo"
+    },
+    "total_emergy": {
+      "type": "number",
+      "description": "Emergia total do sistema (sej)"
+    },
+    "renewable_emergy": {
+      "type": "number",
+      "description": "Emergia de fontes renov\u00e1veis (R)"
+    },
+    "non_renewable_emergy": {
+      "type": "number",
+      "description": "Emergia de fontes n\u00e3o renov\u00e1veis (N)"
+    },
+    "purchased_emergy": {
+      "type": "number",
+      "description": "Emergia de inputs comprados (F)"
+    },
+    "transformity": {
+      "type": "number",
+      "description": "Transformidade do produto (sej/J ou sej/g)"
+    },
+    "eyr": {
+      "type": "number",
+      "description": "Emergy Yield Ratio (Y/(F))"
+    },
+    "elr": {
+      "type": "number",
+      "description": "Environmental Loading Ratio ((N+F)/R)"
+    },
+    "esi": {
+      "type": "number",
+      "description": "Emergy Sustainability Index (EYR/ELR)"
+    },
+    "renewability": {
+      "type": "number",
+      "description": "Porcentagem de renovabilidade (%R)"
+    },
+    "process_results": {
+      "type": "array",
+      "description": "Resultados por processo",
+      "items": {
+        "type": "object",
+        "properties": {
+          "process_id": {
+            "type": "string"
+          },
+          "process_name": {
+            "type": "string"
+          },
+          "total_emergy": {
+            "type": "number"
+          },
+          "transformity": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "flow_results": {
+      "type": "array",
+      "description": "Resultados por fluxo",
+      "items": {
+        "type": "object",
+        "properties": {
+          "flow_id": {
+            "type": "string"
+          },
+          "flow_name": {
+            "type": "string"
+          },
+          "emergy_value": {
+            "type": "number"
+          },
+          "percentage": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "project_id",
+    "calculation_name",
+    "total_emergy"
+  ]
+}
